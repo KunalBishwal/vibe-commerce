@@ -71,13 +71,26 @@ Implements product listing, cart management, checkout flow, and database persist
 | POST    | `/api/checkout`      | Mock checkout → receipt |
 
 ---
-
-## 🧩 Local Setup & Run
+```
+## ⚙️ Local Setup & Run
 
 ### 1️⃣ Clone Repository
 ```bash
 git clone https://github.com/KunalBishwal/vibe-commerce
-cd vibe-commerce-cart
+cd vibe-commerce
+```
+### 1️⃣ Setup Backend
+``` bash
+cd backend
+npm install
+npm run seed     # Seed database with sample products
+npm run dev      # Starts backend on http://localhost:4000
+```
+### 1️⃣ Setup Frontend
+```bash
+cd ../frontend
+npm install
+npm run dev      # Starts frontend on http://localhost:8080
 ```
 
 ## 🧾 Demo
