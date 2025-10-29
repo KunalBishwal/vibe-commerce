@@ -1,36 +1,46 @@
 # 🛒 Vibe Commerce – Full Stack Mock E-Com Cart
 
-A full-stack shopping-cart app built for the **Vibe Commerce internship assignment**.  
-Implements product listing, cart management, checkout flow, and DB persistence using **React + Vite**, **Node**, and **SQLite**.
+A full-stack shopping cart web app built for the **Vibe Commerce Internship Assignment**.  
+Implements product listing, cart management, checkout flow, and database persistence using **React (Vite)**, **Node.js (Express)**, and **SQLite**.
 
 ---
 
 ## 🚀 Tech Stack
 
-**Frontend:** React (Vite + TypeScript) · TailwindCSS · React Query · ShadCN UI  
-**Backend:** Node.js · Express · SQLite · Fake Store API integration  
+**Frontend**
+- React (Vite + TypeScript)
+- TailwindCSS
+- React Query
+- ShadCN UI
+- Lucide Icons
+
+**Backend**
+- Node.js
+- Express.js
+- SQLite
+- Fake Store API Integration
 
 ---
 
-## ⚙️ Project Structure
+## 📂 Project Structure
 
-``` bash
-/vibe-mock-cart
+```bash
+/vibe-commerce
 │
-├── /backend # Express + SQLite API
-│ ├── db.js
-│ ├── seed.js
-│ ├── server.js
-│ └── package.json
+├── /backend                 # Express + SQLite backend API
+│   ├── db.js
+│   ├── seed.js
+│   ├── server.js
+│   └── package.json
 │
-├── /frontend # React (Vite) client
-│ ├── src/
-│ ├── public/
-│ ├── vite.config.ts
-│ └── package.json
+├── /frontend                # React + Vite frontend
+│   ├── src/
+│   ├── public/
+│   ├── vite.config.ts
+│   └── package.json
 │
 └── README.md
-```
+
 ---
 ## 🧩 Core Features
 
@@ -66,14 +76,25 @@ Implements product listing, cart management, checkout flow, and DB persistence u
 
 ### 1️⃣ Clone Repository
 ```bash
-git clone https://github.com/<your-username>/vibe-commerce-cart.git
+git clone https://github.com/KunalBishwal/vibe-commerce
 cd vibe-commerce-cart
-
-``` bash
-DEMO
-
-Include:
-
-/screenshots folder with UI images
-
 ```
+
+## 🧾 Demo
+
+🎥 **Loom Video Walkthrough:**  
+[https://www.loom.com/share/684f4690cb0041f2b97c66b115b6633c](https://www.loom.com/share/684f4690cb0041f2b97c66b115b6633c)
+
+📦 **GitHub Repository:**  
+[https://github.com/KunalBishwal/vibe-commerce](https://github.com/KunalBishwal/vibe-commerce)
+
+---
+
+## 👨‍💻 Author
+
+**Kunal Bishwal**  
+Full Stack Developer · Engineering Student @ SRM University  
+
+📧 **Email:** [kunalbishwal@gmail.com](mailto:kunalbishwal@gmail.com)  
+🔗 **GitHub:** [https://github.com/KunalBishwal](https://github.com/KunalBishwal)
+
