@@ -70,19 +70,10 @@ git clone https://github.com/<your-username>/vibe-commerce-cart.git
 cd vibe-commerce-cart
 
 ``` bash
+DEMO
 
 Include:
 
 /screenshots folder with UI images
-
-1–2 min Loom/YouTube video showing:
-
- - Products load
-
- - Add to cart
-
- - Remove / update cart
-
- - Checkout → Receipt
 
 ```
