@@ -1,6 +1,6 @@
 # 🛒 Vibe Commerce – Full Stack Mock E-Com Cart
 
-A full-stack shopping cart web app built for the **Vibe Commerce Internship Assignment**.  
+A full-stack shopping cart web app built for the **Vibe Commerce**.  
 Implements product listing, cart management, checkout flow, and database persistence using **React (Vite)**, **Node.js (Express)**, and **SQLite**.
 
 ---
